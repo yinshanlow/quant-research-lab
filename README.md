@@ -41,7 +41,7 @@ gates the ML signal needed to clear were cleared.
   isn't leaking information, so "not promoted" is a real result, not an
   artifact of a broken backtest.
 - **This retests, properly, a finding from the sibling
-  [`quant-finance-toolkit`](../quant-finance-toolkit) repo**, where the same
+  [`quant-finance-toolkit`](https://github.com/yinshanlow/quant-finance-toolkit) repo**, where the same
   kind of ML-vs-baseline comparison was run on 4 tickers over 5 years — too
   small a sample to trust either direction. This study reruns the same
   question on a real cross-sectional universe with pre-registration,
@@ -174,7 +174,7 @@ python -m runners.run_03_figures
 
 ## Related research
 
-Sibling project: [`quant-finance-toolkit`](../quant-finance-toolkit) — the
+Sibling project: [`quant-finance-toolkit`](https://github.com/yinshanlow/quant-finance-toolkit) — the
 original 4-ticker version of this comparison lives in its
 `ai_augmented/signal_model.py`, alongside options pricing, portfolio risk
 (VaR/CVaR with a Kupiec backtest), and a C++ performance module. That

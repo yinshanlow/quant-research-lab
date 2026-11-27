@@ -72,7 +72,7 @@ for next-month returns, beyond a single, unfit, hand-crafted 3-month momentum ru
 round-trip cost — tested on 30 large-cap US equities across 6 sectors, 2008–2026.
 
 This retests a finding from the sibling
-[`quant-finance-toolkit`](https://github.com/yinshanlow/data_ai_project/tree/main/quant-finance-toolkit)
+[`quant-finance-toolkit`](https://github.com/yinshanlow/quant-finance-toolkit)
 repo, where the same comparison ran on 4 tickers over 5 years — too small a sample to trust either way.
 Design (universe, factor definitions, hyperparameter grid, promotion gates) was frozen and committed to
 git **before** any real price data entered the repository.
@@ -189,7 +189,7 @@ python -m runners.run_03_figures""",
     )
     st.markdown(
         """
-Sibling project: [`quant-finance-toolkit`](https://github.com/yinshanlow/data_ai_project/tree/main/quant-finance-toolkit)
+Sibling project: [`quant-finance-toolkit`](https://github.com/yinshanlow/quant-finance-toolkit)
 covers options pricing, portfolio risk, and AI-augmented research more broadly — this repo goes deep on a
 single hypothesis with the falsification discipline a breadth-first toolkit can't fit into one module.
         """
